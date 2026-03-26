@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imran Ki HTML Storybook</title>
+    <!-- Tailwind CSS for Responsive Design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f0fdf4; transition: background-color 0.5s ease; }
+        .book-page { animation: slideIn 0.5s ease-out forwards; }
+        
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        /* Styling for code snippets in the story */
+        .code-tag {
+            background-color: #e2e8f0;
+            color: #d926a9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="font-sans flex items-center justify-center min-h-screen p-4 sm:p-6" id="mainBody">
+
+    <!-- The Storybook Container (Responsive) -->
+    <div class="bg-white rounded-3xl shadow-2xl p-6 sm:p-10 max-w-3xl w-full relative overflow-hidden border-4 border-green-300">
+        
+        <!-- Book Header -->
+        <div class="text-center mb-6 sm:mb-8 border-b-2 border-dashed border-gray-300 pb-4">
+            <h1 class="text-2xl sm:text-4xl font-extrabold text-green-600 tracking-wide">
+                <i class="fas fa-laptop-code mr-2"></i> Corvit HTML Notes
+            </h1>
+            <p class="text-gray-500 mt-2 text-base sm:text-lg">Imran Ke Liye Asaan Kahani</p>
+        </div>
+
+        <!-- PAGE 1: HTML Structure -->
+        <div id="page1" class="book-page">
+            <div class="flex justify-center mb-4 sm:mb-6 text-5xl sm:text-6xl text-blue-500">
+                <i class="fas fa-home"></i>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-bold text-gray-800 mb-4 text-center">Chapter 1: Website Ka Ghar</h2>
+            <div class="text-gray-600 text-base sm:text-lg leading-relaxed space-y-4">
+                <p>
+                    Corvit mein Sir ne bataya ke har website ek ghar ki tarah hoti hai. Is ghar ki sab se bahar wali deewar ko hum <span class="code-tag">&lt;html&gt;</span> kehte hain.
+                </p>
+                <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><span class="code-tag">&lt;head&gt;</span>: Yeh ghar ka dimaagh hai. Yahan <span class="code-tag">&lt;title&gt;</span> lagate hain jo browser ke tab mein nazar aata hai.</li>
+                        <li><span class="code-tag">&lt;body&gt;</span>: Yeh ghar ka wo hissa hai jo sab mehmanon (users) ko nazar aata hai. Humara sara design yahan banta hai!</li>
+                    </ul>
+                </div>
+                <p class="text-center italic text-sm text-gray-500 mt-4">(Jo tag khulta hai <span class="code-tag">&lt;tag&gt;</span>, wo band bhi hota hai <span class="code-tag">&lt;/tag&gt;</span>)</p>
+            </div>
+        </div>
+
+        <!-- PAGE 2: Text Formatting -->
+        <div id="page2" class="book-page hidden">
+            <div class="flex justify-center mb-4 sm:mb-6 text-5xl sm:text-6xl text-orange-500">
+                <i class="fas fa-font"></i>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-bold text-gray-800 mb-4 text-center">Chapter 2: Likhai Ke Style</h2>
+            <div class="text-gray-600 text-base sm:text-lg leading-relaxed space-y-4">
+                <p>
+                    Ab ghar (body) ban gaya, toh us mein saman rakhna hai! Likhne ke liye hum mukhtalif Tags use karte hain:
+                </p>
+                <div class="bg-orange-50 p-4 rounded-lg border border-orange-100">
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><span class="code-tag">&lt;h1&gt;</span> se le kar <span class="code-tag">&lt;h6&gt;</span>: Yeh Headings hain. h1 sab se bari aur h6 sab se choti hoti hai.</li>
+                        <li><span class="code-tag">&lt;p&gt;</span>: Yeh Paragraph hai, lambi baatein likhne ke liye.</li>
+                        <li><span class="code-tag">&lt;b&gt;</span>: Agar kisi lafz ko <b>Mota (Bold)</b> karna ho.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 3: Images & Links -->
+        <div id="page3" class="book-page hidden">
+            <div class="flex justify-center mb-4 sm:mb-6 text-5xl sm:text-6xl text-pink-500">
+                <i class="fas fa-image"></i>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-bold text-gray-800 mb-4 text-center">Chapter 3: Tasveerein Aur Raste</h2>
+            <div class="text-gray-600 text-base sm:text-lg leading-relaxed space-y-4">
+                <p>
+                    Kya koi website tasveeron ke baghair achi lagti hai? Bilkul nahi!
+                </p>
+                <div class="bg-pink-50 p-4 rounded-lg border border-pink-100">
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><span class="code-tag">&lt;img src="..."&gt;</span>: Yeh tag website par tasveer lagata hai. "src" mein hum tasveer ka address dete hain. Iska koi closing tag nahi hota!</li>
+                        <li><span class="code-tag">&lt;a href="..."&gt;</span>: Yeh Anchor tag hai. Yeh ek jadooi darwaza (Link) banata hai. Is par click karein toh aap naye page par pohanch jate hain.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE 4: Jadooi Ustad (Gemini AI) -->
+        <div id="page4" class="book-page hidden">
+            <div class="flex justify-center mb-4 sm:mb-6 text-5xl sm:text-6xl text-purple-500">
+                <i class="fas fa-magic"></i>
+            </div>
+            <h2 class="text-xl sm:text-3xl font-bold text-gray-800 mb-4 text-center">Chapter 4: Jadooi Ustad ✨</h2>
+            <p class="text-gray-600 text-sm sm:text-base leading-relaxed text-center mb-6">
+                Imran bhai, agar koi HTML Tag samajh nahi aa raha (jaise Table ya List), toh bas uska naam yahan likhein. Jadooi Ustad aapko asaan Roman Urdu mein samjhayega!
+            </p>
+
+            <div class="bg-purple-50 p-4 sm:p-6 rounded-xl border-2 border-purple-200">
+                <input id="aiTopic" type="text" placeholder="e.g., HTML Tables, lists, forms..." class="w-full p-3 sm:p-4 mb-4 rounded-lg border border-purple-300 focus:outline-none focus:ring-2 focus:ring-purple-500 text-lg">
+                
+                <button id="generateBtn" onclick="askGemini()" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 sm:py-4 px-4 rounded-lg shadow-md transition transform hover:scale-[1.02] text-lg">
+                    <i class="fas fa-wand-magic-sparkles mr-2"></i> Samjhao Ustad
+                </button>
+
+                <!-- Loading State -->
+                <div id="aiLoading" class="hidden mt-6 text-center text-purple-600 font-medium animate-pulse text-lg">
+                    <i class="fas fa-spinner fa-spin mr-2"></i> Ustad soch rahe hain...
+                </div>
+
+                <!-- AI Response Area -->
+                <div id="aiResponse" class="mt-6 text-gray-700 leading-relaxed text-base sm:text-lg hidden p-4 sm:p-6 bg-white rounded-lg shadow-inner border border-purple-100">
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons (Responsive) -->
+        <div class="flex justify-between items-center mt-8 sm:mt-10 pt-4 border-t border-gray-200">
+            <button id="prevBtn" onclick="previousPage()" class="text-green-600 font-bold px-4 py-2 sm:px-6 sm:py-3 rounded-lg disabled:opacity-30 disabled:cursor-not-allowed hover:bg-green-50 transition flex items-center" disabled>
+                <i class="fas fa-arrow-left mr-2"></i> Peeche
+            </button>
+            
+            <div class="text-gray-500 font-bold text-sm sm:text-base bg-gray-100 px-4 py-2 rounded-full">
+                <span id="pageNumber">1</span> / 4
+            </div>
+
+            <button id="nextBtn" onclick="nextPage()" class="text-white bg-green-600 hover:bg-green-700 font-bold px-4 py-2 sm:px-6 sm:py-3 rounded-lg shadow-md transition flex items-center">
+                Aagay <i class="fas fa-arrow-right ml-2"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Page Navigation Logic
+        let currentPage = 1;
+        const totalPages = 4;
+
+        function nextPage() {
+            if (currentPage < totalPages) {
+                document.getElementById('page' + currentPage).classList.add('hidden');
+                currentPage++;
+                document.getElementById('page' + currentPage).classList.remove('hidden');
+                updateControls();
+            }
+        }
+
+        function previousPage() {
+            if (currentPage > 1) {
+                document.getElementById('page' + currentPage).classList.add('hidden');
+                currentPage--;
+                document.getElementById('page' + currentPage).classList.remove('hidden');
+                updateControls();
+            }
+        }
+
+        function updateControls() {
+            document.getElementById('pageNumber').innerText = currentPage;
+            document.getElementById('prevBtn').disabled = (currentPage === 1);
+            
+            if (currentPage === totalPages) {
+                document.getElementById('nextBtn').classList.add('hidden');
+            } else {
+                document.getElementById('nextBtn').classList.remove('hidden');
+            }
+        }
+
+        /* =========================================
+           CHAPTER 4 (GEMINI AI Integration)
+           ========================================= */
+        const apiKey = ""; // API key will be auto-injected by the environment
+
+        // Retry logic for API
+        async function fetchWithRetry(url, options, retries = 5, delay = 1000) {
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                    return await response.json();
+                } catch (e) {
+                    if (i === retries - 1) throw e;
+                    await new Promise(res => setTimeout(res, delay));
+                    delay *= 2; 
+                }
+            }
+        }
+
+        async function askGemini() {
+            const topicInput = document.getElementById('aiTopic');
+            const topic = topicInput.value.trim();
+            if(!topic) {
+                alert("Imran bhai, pehle koi HTML tag ya topic likhein!");
+                return;
+            }
+
+            const aiResponseDiv = document.getElementById('aiResponse');
+            const aiLoading = document.getElementById('aiLoading');
+            const btn = document.getElementById('generateBtn');
+
+            // UI Reset
+            aiResponseDiv.classList.add('hidden');
+            aiResponseDiv.innerHTML = "";
+            aiLoading.classList.remove('hidden');
+            btn.disabled = true;
+            btn.classList.add('opacity-50');
+
+            // The Prompt
+            const systemPrompt = "You are a helpful Web Development instructor from Corvit Gulberg teaching HTML to a beginner student named Imran. Explain the requested HTML tag or concept using a short, simple analogy in Roman Urdu. Keep it under 100 words. Format with basic HTML like <b> and <br> for readability. Be very encouraging.";
+            const userPrompt = `Imran ko '${topic}' ke baare mein samjhao.`;
+
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: userPrompt }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] }
+            };
+
+            try {
+                const data = await fetchWithRetry(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                // Get response and format it
+                let text = data.candidates?.[0]?.content?.parts?.[0]?.text || "Mafi chahta hoon Imran bhai, jadoo kaam nahi kiya, dobara try karein.";
+                aiResponseDiv.innerHTML = text;
+                aiResponseDiv.classList.remove('hidden');
+            } catch (error) {
+                aiResponseDiv.innerHTML = `<span class="text-red-500 font-bold"><i class="fas fa-exclamation-triangle"></i> Network ka masla hai Imran bhai (${error.message}). Thori der baad try karein.</span>`;
+                aiResponseDiv.classList.remove('hidden');
+            } finally {
+                aiLoading.classList.add('hidden');
+                btn.disabled = false;
+                btn.classList.remove('opacity-50');
+            }
+        }
+    </script>
+</body>
+</html>
